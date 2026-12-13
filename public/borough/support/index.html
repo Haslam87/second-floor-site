@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Support · Borough</title>
+<meta name="description" content="Help with Borough, the British town-building game for iPad, from Second Floor Digital.">
+<link rel="stylesheet" href="/borough/style.css">
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <div class="eyebrow">Borough</div>
+    <h1>Support</h1>
+    <p class="lede">Help with Borough, the British town-building game for iPad, from Second Floor Digital.</p>
+  </header>
+
+  <div class="card">
+    <h2>Get in touch</h2>
+    <p>Email us about anything: a bug, a question, an idea, or a town that's gone wrong. We usually reply within one working day. For a bug, the quickest way is <em>Send feedback</em> in the game's menu, which adds your iPad model and the game's version for us.</p>
+    <div class="email-row">
+      <a class="email" id="email" href="mailto:Contact@secondfloordigital.co.uk">Contact@secondfloordigital.co.uk</a>
+      <button type="button" id="copy">Copy</button>
+    </div>
+  </div>
+
+  <section>
+    <div class="section-label"><span>Common questions</span><div class="rule"></div></div>
+    <div class="faq">
+      <details>
+        <summary>How do I get started?</summary>
+        <p>The first time you play, a short tutorial walks you through laying a road, zoning homes, and switching on power and water. You can run it again at any time from Settings. The Handbook (the book icon at the top right) explains everything else.</p>
+      </details>
+      <details>
+        <summary>Nothing is being built in my town</summary>
+        <p>Homes and businesses need a road, power and mains water. Power runs along the streets from a power station beside a road; water runs along the mains you lay from a water tower. Tap a plot with Look to see what it's waiting for.</p>
+      </details>
+      <details>
+        <summary>Are my towns saved? What if I get a new iPad?</summary>
+        <p>Borough saves as you play. With iCloud Drive on, your towns are also copied to your iCloud Drive, and they appear on a new iPad signed in to the same Apple Account. You can also export any town as a file from the game's menu (<em>Save town file</em>) and open it on another iPad.</p>
+      </details>
+      <details>
+        <summary>The game runs slowly on my iPad</summary>
+        <p>Open Settings → Graphics and choose a lower setting. Big towns ask a lot of older iPads; the lower settings keep the game smooth with little loss of detail.</p>
+      </details>
+      <details>
+        <summary>Which iPads can play Borough?</summary>
+        <p>Any iPad that runs iPadOS 15 or later. Newer iPads give the smoothest play in big towns.</p>
+      </details>
+      <details>
+        <summary>How do I get a refund?</summary>
+        <p>Purchases are handled by Apple. To ask for a refund, go to <a href="https://reportaproblem.apple.com">reportaproblem.apple.com</a> and sign in with your Apple Account.</p>
+      </details>
+    </div>
+  </section>
+  <nav class="links" aria-label="Borough pages">
+    <a href="/borough/privacy/">Privacy Policy</a>
+  </nav>
+  <footer>
+    <div class="tag">A very British town builder</div>
+  </footer>
+</div>
+<script>
+  document.getElementById('copy').addEventListener('click', function () {
+    var btn = this
+    navigator.clipboard.writeText('Contact@secondfloordigital.co.uk').then(function () {
+      btn.textContent = 'Copied'
+    })
+  })
+</script>
+</body>
+</html>

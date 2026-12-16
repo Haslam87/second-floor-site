@@ -1,6 +1,16 @@
 {
   "redirects": [
     {
+      "source": "/borough",
+      "destination": "/",
+      "permanent": false
+    },
+    {
+      "source": "/borough/",
+      "destination": "/",
+      "permanent": false
+    },
+    {
       "source": "/about",
       "destination": "/",
       "permanent": false
@@ -14,7 +24,12 @@
   "headers": [
     {
       "source": "/.well-known/apple-app-site-association",
-      "headers": [{ "key": "Content-Type", "value": "application/json" }]
+      "headers": [
+        {
+          "key": "Content-Type",
+          "value": "application/json"
+        }
+      ]
     }
   ]
 }

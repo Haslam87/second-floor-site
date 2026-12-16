@@ -110,12 +110,14 @@ function App() {
         <div className="bg" />
         <div className="shade" />
         <div className="copy">
-          <span className="kicker">Town builder · iPad</span>
+          <span className="kicker">Out now · iPad</span>
           <h2 id="borough-name" className="borough-name">
             Borough
           </h2>
           <p className="line">Found a very British town in 1972 and steer it through fifty years of history.</p>
-          <span className="cta soon">Coming soon to iPad</span>
+          <a className="cta" href="https://apps.apple.com/app/id6828133151">
+            Download on the App Store <span aria-hidden="true">›</span>
+          </a>
         </div>
       </section>
 

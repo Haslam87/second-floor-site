@@ -2,12 +2,12 @@
   "redirects": [
     {
       "source": "/borough",
-      "destination": "/",
+      "destination": "https://apps.apple.com/app/id6828133151",
       "permanent": false
     },
     {
       "source": "/borough/",
-      "destination": "/",
+      "destination": "https://apps.apple.com/app/id6828133151",
       "permanent": false
     },
     {

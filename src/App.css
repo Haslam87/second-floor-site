@@ -125,6 +125,9 @@
 .cta.soon {
   cursor: default;
 }
+a.cta {
+  text-decoration: none;
+}
 .delos .cta {
   align-self: flex-end;
 }
